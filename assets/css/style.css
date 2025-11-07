@@ -1,0 +1,12 @@
+/* faktu_app/assets/css/style.css */
+/* Tema Warna Dasar */
+body {
+    background-color: #f8f9fa; /* Abu-abu muda konsisten */
+    font-family: Arial, sans-serif;
+}
+
+/* Jika Anda ingin sidebar terlihat seragam */
+.sidebar {
+    background-color: #343a40; /* Warna gelap untuk Sidebar */
+    color: #ffffff;
+}
